@@ -1,8 +1,9 @@
 import MetaCased
 
-let a = 17
-let b = 25
+@MetaCased
+enum Test {
+    case one, two
+    case three(Int)
+}
 
-let (result, code) = #stringify(a + b)
-
-print("The value \(result) was produced by the code \"\(code)\"")
+print(Test.Kind.three)
