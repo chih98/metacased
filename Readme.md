@@ -30,7 +30,7 @@ The macro generates `Download.Kind.queued`, `.downloading`, and `.failed`. Both 
 
 ## Installation
 
-Use **Swift 6.4 or later**. The repository is private, so your Git client or Xcode account needs read access.
+Use **Swift 6.4 or later**.
 
 **In Xcode**, choose **File → Add Package Dependencies**, enter `https://github.com/chih98/metacased.git`, and select the **MetaCased** library for your app target. Use **Up to Next Major Version** starting at **1.0.0**.
 
